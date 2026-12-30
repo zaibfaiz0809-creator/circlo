@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <>
       <Market />
-      <section className="wrap"><h2>How Peerly works</h2>
+      <section className="wrap"><h2>How Circlo works</h2>
         <ol className="mt-6 grid gap-6 sm:grid-cols-3">{steps.map(([t, d], n) => <li key={t}><strong>{n + 1}. {t}</strong><p>{d}</p></li>)}</ol>
       </section>
       <section className="wrap"><h2>Stay safe</h2>

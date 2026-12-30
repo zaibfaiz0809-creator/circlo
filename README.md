@@ -1,7 +1,7 @@
 # circlo
 Everything goes around.
 
-# Peerly (milestone 1)
+# Circlo (milestone 1)
 Homepage with sample data. Needs Node.js 20.9 or newer.
 
     npm install

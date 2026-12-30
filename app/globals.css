@@ -6,7 +6,7 @@ html { scroll-behavior: smooth; }
   .wrap { @apply mx-auto max-w-6xl px-4 py-12; }
   .wrap h2 { @apply text-2xl font-bold sm:text-3xl; }
   .btn { @apply rounded-xl bg-marigold px-5 py-2 font-semibold text-navy; }
-  /* Price tag with a punched hole: Peerly's signature shape */
+  /* Price tag with a punched hole: Circlo's signature shape */
   .tag { @apply relative inline-block bg-marigold py-1 pr-3 pl-6 font-bold text-navy; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%); }
   .tag::before { content: ""; @apply absolute top-1/2 left-3 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-white; }
 }

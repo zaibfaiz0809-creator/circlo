@@ -32,7 +32,7 @@ export default function Market() {
   return (
     <>
       <section className="bg-navy text-white"><div className="wrap">
-        <h1 className="max-w-2xl text-4xl font-extrabold sm:text-6xl">Your stuff. Someone else’s treasure.</h1>
+        <h1 className="max-w-2xl text-4xl font-extrabold sm:text-6xl">Everything goes around.</h1>
         <p className="mt-4 text-white/80">India’s marketplace for students. Buy, sell and rent with other students.</p>
         <form onSubmit={(e) => { e.preventDefault(); toResults(); }} className="mt-8 flex flex-col gap-2 rounded-2xl bg-white p-2 text-navy sm:flex-row">
           <input aria-label="Search products" placeholder="Search books, calculators, cameras" value={q} onChange={(e) => setQ(e.target.value)} className="flex-1 px-3 py-2" />
