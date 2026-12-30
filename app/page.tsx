@@ -1,12 +1,14 @@
 import Link from "next/link";
 import Market from "@/components/Market";
+import { categories } from "@/lib/data";
 
 const steps = [["List it", "Add photos, a price and the condition."], ["Agree", "Chat with another student and settle the details."], ["Meet", "Hand over in a public campus spot."]];
 
-export default function Home() {
+export default async function Home({ searchParams }: { searchParams: Promise<{ q?: string; city?: string; cat?: string }> }) {
+  const { q, city, cat } = await searchParams;
   return (
     <>
-      <Market />
+      <Market key={`${q}-${city}-${cat}`} search={q} place={city} category={cat ? categories[Number(cat)] : ""} />
       <section className="wrap"><h2>How Circlo works</h2>
         <ol className="mt-6 grid gap-6 sm:grid-cols-3">{steps.map(([t, d], n) => <li key={t}><strong>{n + 1}. {t}</strong><p>{d}</p></li>)}</ol>
       </section>
